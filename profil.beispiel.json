@@ -1,0 +1,5 @@
+{
+  "exports": [
+    {"datei": "Gesamtmodell.ifc", "max_bytes": 100000000}
+  ]
+}
